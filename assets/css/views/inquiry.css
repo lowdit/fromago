@@ -1,7 +1,5 @@
 /* Vue inquiry — Fromago : confiance, formulaires, mesure étroite */
 .lowdit--view-inquiry {
-  --view-accent: var(--lowdit-accent-marque);
-  --view-surface-page: var(--lowdit-color-background);
   --lowdit-main-max: 56rem;
   background: var(--lowdit-color-background);
 }
@@ -19,7 +17,7 @@
 }
 
 .lowdit--view-inquiry .lowdit-header {
-  border-bottom: 1px solid var(--lowdit-border-subtle);
+  border-bottom: 1px solid var(--lowdit-color-line);
   background: var(--lowdit-color-surface);
 }
 
@@ -47,7 +45,7 @@
 /* Cartes de sections (accueil) */
 .lowdit--view-inquiry .lowdit-card {
   border-radius: var(--lowdit-radius-md, 0.5rem);
-  border: 1px solid var(--lowdit-border-subtle);
+  border: 1px solid var(--lowdit-color-line);
   background: var(--lowdit-color-surface);
   box-shadow: 0 1px 2px color-mix(in srgb, var(--lowdit-color-text) 6%, transparent);
   padding: var(--lowdit-space-4, 1rem) var(--lowdit-space-5, 1.5rem);
@@ -55,7 +53,7 @@
 }
 
 .lowdit--view-inquiry .lowdit-card:has(a):hover {
-  border-color: color-mix(in srgb, var(--lowdit-accent-marque) 40%, var(--lowdit-border-subtle));
+  border-color: color-mix(in srgb, var(--lowdit-accent-marque) 40%, var(--lowdit-color-line));
   box-shadow: 0 0.35rem 1rem color-mix(in srgb, var(--lowdit-color-text) 10%, transparent);
 }
 
@@ -67,7 +65,7 @@
 .lowdit--view-inquiry .single-container,
 .lowdit--view-inquiry .lowdit-main .fg-wrapper > .markdown {
   background: var(--lowdit-color-surface);
-  border: 1px solid var(--lowdit-border-subtle);
+  border: 1px solid var(--lowdit-color-line);
   border-radius: var(--lowdit-radius-lg, 0.75rem);
   padding: var(--lowdit-space-5, 1.5rem);
   margin-bottom: var(--lowdit-space-5, 1.5rem);
@@ -109,7 +107,7 @@
 .lowdit--view-inquiry .form-submit {
   margin-top: var(--lowdit-space-5, 1.5rem);
   padding-top: var(--lowdit-space-4, 1rem);
-  border-top: 1px solid var(--lowdit-border-subtle);
+  border-top: 1px solid var(--lowdit-color-line);
   text-align: left;
 }
 
@@ -121,16 +119,6 @@
 
 .lowdit--view-inquiry .form-submit .btn {
   display: inline-block;
-}
-
-/* Règles de la vue, sorties des feuilles communes du kit (2026-11-25). */
-.lowdit--view-inquiry {
-  --lowdit-charte-accent: var(--lowdit-color-highlight);
-  --lowdit-charte-gradient: linear-gradient(
-    165deg,
-    var(--lowdit-color-highlight) 0%,
-    var(--lowdit-color-text) 100%
-  );
 }
 
 .lowdit--view-inquiry input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="button"]):focus-visible,
