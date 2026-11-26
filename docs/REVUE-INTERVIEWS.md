@@ -147,7 +147,7 @@ formulaire. Ce qui **décroche**, c'est l'**héritage du thème autonome** :
 | 2 | Sommaire de debug de l'accueil | **supprimé** `layouts/index.html` et `layouts/_default/list.html` (listings `hugo.IsServer` « toutes les pages ») : l'accueil et les listes sont désormais gouvernés par **minigo** | `fromago/layouts/index.html`, `fromago/layouts/_default/list.html` (retirés) |
 | 2b | Panneau **debug** dupliqué (fromago + sligo) | **centralisé dans minigo** : `_partials/debug/{debug,debugprint,debuglist,debuglist-element}.html` + assets (`css/debug.css`, `css/checka11y.css`, `js/debug.js`, `js/debug/*`) + include dans `baseof` (`HUGO_ENV=dev`). Version retenue : `debugprint.html` **corrigée** (`.Language.Locale` au lieu de `LanguageCode` déprécié). Retiré de fromago. | `minigo/layouts/_partials/debug/*`, `minigo/assets/…`, `minigo/layouts/_default/baseof.html` |
 | 3 | Sécurité `interviews.yml` | payload via `env:` (aucune interpolation dans `run:`), validation stricte `slugpath`+`slugname`+`realpath`, `permissions:` explicites, suppression du `awk`, `body` corrigé, `checkout@v4`, `create-pull-request@v6`, date = `data.date` (fallback `%F`) | `.github/workflows/interviews.yml` + `exampleSite/.github/workflows/interviews.yml` |
-| 4 | README — commande cassée | `--theme "fromago"` remplacé par `theme = ["minigo","fromago"]` + section « Deux sites » et « Workflow PR » | `fromago/README.md` |
+| 4 | README — commande cassée | `--theme "fromago"` remplacé par `theme = ["minigo","fromago"]` + section « Deux sites » et « Workflow PR » | `fromago/README.md` (retiré le 2026-11-26) |
 
 ## 7. Reste à décider (arbitrage humain)
 
