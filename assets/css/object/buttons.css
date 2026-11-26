@@ -19,7 +19,7 @@ input[type="submit"],.btn,::file-selector-button {
   transition: background 0.45s;
   text-decoration: none;
   letter-spacing: .03125em;
-  color: #fff;
+  color: var(--lowdit-color-action-foreground);
   border: none;
   border-radius: 0;
   transition: all ease 0.15s;
@@ -63,7 +63,7 @@ input[type="submit"]:disabled,
   --base-opacity: 0;
   --enable-shadows: none;
   --btn-bg--state: transparent;
-  color: var(--text-color, #555);
+  color: var(--text-color, var(--lowdit-color-text-muted));
 }
 
 .primary {

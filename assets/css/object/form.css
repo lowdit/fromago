@@ -4,7 +4,7 @@
 
 :root {
   --form-control-color: hsl(var(--base-violet), var(--base-sat), var(--base-light));
-  --background-color-section: #fdfdfd;
+  --background-color-section: var(--lowdit-color-surface);
 }rgba(253, 253, 253, 0)
 
 form, .form-completed {
@@ -88,7 +88,7 @@ textarea {
   vertical-align: middle;
   border: 1px solid var(--color-grey-dark);
   outline: none;
-  background-color: #f5f5f5;
+  background-color: var(--lowdit-color-background);
 }
 
 input[type=text]:optional,
@@ -183,7 +183,7 @@ input[type=number]:not(:placeholder-shown):invalid {
 input[type=button] {
   margin-top: 0;
   margin-bottom: 4px;
-  box-shadow: 0 5px grey,0 0 20px #bbb;
+  box-shadow: 0 5px grey,0 0 20px var(--lowdit-color-line);
 }
 
 input[type=button]:active {
@@ -215,7 +215,7 @@ input[type=button]:active {
 }
 
 .form-submit > p {
-  color: #333;
+  color: var(--lowdit-color-text);
   max-width: 250px;
   text-align: right;
 }
