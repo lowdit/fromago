@@ -119,4 +119,4 @@ Pour une enquête **clôturée** (plus valide) : `formclosed = true` dans le fro
 
 ## Vues et moteurs
 
-Vue **inquiry** (Fromago) : confiance, mesure étroite, formulaires. Voir `lowdit-brand/brand/VUES-PREMIUM.md`.
+Vue **inquiry** (Fromago) : confiance, mesure étroite, formulaires. Voir `lowdit-kit/docs/MODELES.md`.

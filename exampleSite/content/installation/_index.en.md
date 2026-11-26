@@ -84,4 +84,4 @@ For a **closed** survey (no longer valid): `formclosed = true` in front matter â
 
 ## Vues and engines
 
-Vue **inquiry** (Fromago): trust, narrow measure, forms. See `lowdit-brand/brand/VUES-PREMIUM.md`.
+Vue **inquiry** (Fromago): trust, narrow measure, forms. See `lowdit-kit/docs/MODELES.md`.
