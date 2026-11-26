@@ -55,8 +55,7 @@ defaultContentLanguage = "fr"
 defaultContentLanguageInSubdir = true
 
 [params.lowdit]
-  siteProfile = "inquiry"
-  view = "inquiry"
+  model = "inquiry"
 ```
 
 ## Multilingue — toujours penser au préfixe de langue
@@ -97,8 +96,7 @@ Pour une enquête **clôturée** (plus valide) : `formclosed = true` dans le fro
 
 | Clé | Défaut | Rôle |
 | --- | --- | --- |
-| `view` | `inquiry` | Posture de la vue (confiance, formulaires) |
-| `siteProfile` | `inquiry` | Accueil enquêtes |
+| `model` | `inquiry` | Modèle enquêtes (accueil, confiance, formulaires) |
 | `formsDemo` | `false` | Figer les formulaires (démo) |
 | `logo` / `faviconDir` | — | Marque du site |
 

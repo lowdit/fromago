@@ -41,9 +41,9 @@ It's possible to store the form files in the same repo as the publishing website
 > theme = ["minigo", "fromago"]
 > ```
 >
-> L'accueil et les listes sont alors rendus par Minigo (profil `inquiry`, cf.
-> `[params.lowdit] siteProfile = "inquiry"` / `view = "inquiry"`) ; Fromago
-> n'apporte que les vues de formulaire.
+> L'accueil et les listes sont alors rendus par Minigo (modèle `inquiry`,
+> `[params.lowdit] model = "inquiry"`) ; Fromago n'apporte que les vues de
+> formulaire.
 
 ## Deux sites
 
