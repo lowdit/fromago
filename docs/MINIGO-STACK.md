@@ -6,8 +6,7 @@ Fromago reste un thème formulaires autonome. Pour une vitrine produit Lowdit av
 theme = ["minigo", "fromago"]
 
 [params.lowdit]
-  siteProfile = "inquiry"
-  view = "inquiry"
+  model = "inquiry"
 ```
 
-Synchroniser la marque : `lowdit-brand/scripts/sync-brand.sh themes/minigo`.
+La marque vient du kit, que minigo importe : rien à synchroniser.

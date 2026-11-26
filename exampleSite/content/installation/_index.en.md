@@ -54,8 +54,7 @@ defaultContentLanguage = "fr"
 defaultContentLanguageInSubdir = true
 
 [params.lowdit]
-  siteProfile = "inquiry"
-  view = "inquiry"
+  model = "inquiry"
 ```
 
 ## Multilingual — always mind the language prefix
