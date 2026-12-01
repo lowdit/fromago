@@ -15,6 +15,5 @@ removePathAccents = true
 disableKinds = ["taxonomy", "taxonomyTerm"]
 
 
-# Modèle servi par fromago : feuille des enquêtes et formulaires.
-[params.lowdit.models.inquiry]
-  sheet = "inquiry"
+# Modèle servi par fromago (feuille des enquêtes et formulaires) :
+# data/lowdit/modules/fromago.yaml.
