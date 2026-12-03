@@ -1,0 +1,47 @@
+/* États du formulaire fromago (validation, démonstration, clôture) :
+   feuille de page (data/lowdit/modules/fromago.yaml), pages type form.
+   Sélecteurs sous la vue inquiry (:where, sans spécificité ajoutée). */
+/* Style des messages d'erreur pour validation-enhancer */
+:where(.lowdit--model-inquiry) validation-enhancer[message-prefix="custom"]::after {
+  color: #d32f2f;
+  font-size: 0.8em;
+  display: block;
+  margin-top: 0.25rem;
+}
+
+/* Style des spans d'erreur */
+:where(.lowdit--model-inquiry) span[id^="msg-"] {
+  color: #d32f2f;
+  font-size: 0.8em;
+  display: block;
+  margin-top: 0.25rem;
+}
+
+/* Style des champs invalides */
+:where(.lowdit--model-inquiry) input:invalid, :where(.lowdit--model-inquiry) textarea:invalid, :where(.lowdit--model-inquiry) fieldset:invalid {
+  border-color: #d32f2f;
+}
+
+/* Style des champs valides */
+:where(.lowdit--model-inquiry) input:not([type="hidden"]):not([type="submit"]):not([type="button"]):not([type="checkbox"]):not([type="radio"]):user-valid,
+:where(.lowdit--model-inquiry) textarea:user-valid,
+:where(.lowdit--model-inquiry) select:user-valid {
+  border: 2px solid #4caf50;
+}
+
+/* Formulaire de démonstration / clôturé */
+:where(.lowdit--model-inquiry) .form-demo-note {
+  margin: 0 0 1.5rem;
+  padding: 0.9rem 1.1rem;
+  border-left: 4px solid var(--lowdit-repogo, #2F6BFF);
+  background: color-mix(in srgb, var(--lowdit-repogo, #2F6BFF) 8%, var(--lowdit-color-surface));
+  border-radius: 0.35rem;
+  font-size: 0.95rem;
+}
+:where(.lowdit--model-inquiry) fieldset[disabled] {
+  opacity: 0.72;
+}
+:where(.lowdit--model-inquiry) .form-submit--disabled p {
+  color: var(--lowdit-color-text-subtle, #687280);
+  font-style: italic;
+}

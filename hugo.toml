@@ -17,3 +17,9 @@ disableKinds = ["taxonomy", "taxonomyTerm"]
 
 # Modèle servi par fromago (feuille des enquêtes et formulaires) :
 # data/lowdit/modules/fromago.yaml.
+
+# Le module marche seul (C1) : il importe lui-même le kit. Un site ne
+# déclare que fromago.
+[module]
+  [[module.imports]]
+    path = "github.com/lowdit/lowdit-kit"

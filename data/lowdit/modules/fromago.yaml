@@ -8,3 +8,12 @@ regions: [ouverture, corps, liste]
 modeles:
   inquiry:
     feuille: views/inquiry
+# Feuilles de page (lowdit-kit docs/CSS.md, « Feuilles de page ») : écran
+# des formulaires (type form) et du formulaire de contact (type contact).
+feuilles:
+  - feuille: object/form
+    quand: { types: [form, contact] }
+  - feuille: object/buttons
+    quand: { types: [form] }
+  - feuille: object/form-etats
+    quand: { types: [form] }

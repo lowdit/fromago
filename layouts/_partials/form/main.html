@@ -1,55 +1,8 @@
-{{/* Chargement des CSS partagés */}}
-{{ partialCached "utils/css.html" (dict "context" . "filefolder" "object" "filename" "form") "form" }}
-{{ partialCached "utils/css.html" (dict "context" . "filefolder" "object" "filename" "buttons") "buttons" }}
+{{/* Feuilles (object/form, object/buttons, object/form-etats) : déclarées
+     dans data/lowdit/modules/fromago.yaml, chargées par le kit. */}}
 {{- $demo := (site.Params.lowdit.formsDemo | default false) -}}
 {{- $closed := (.Params.formclosed | default false) -}}
 {{- $inert := or $demo $closed -}}
-<style>
-  /* Style des messages d'erreur pour validation-enhancer */
-  validation-enhancer[message-prefix="custom"]::after {
-    color: #d32f2f;
-    font-size: 0.8em;
-    display: block;
-    margin-top: 0.25rem;
-  }
-
-  /* Style des spans d'erreur */
-  span[id^="msg-"] {
-    color: #d32f2f;
-    font-size: 0.8em;
-    display: block;
-    margin-top: 0.25rem;
-  }
-
-  /* Style des champs invalides */
-  input:invalid, textarea:invalid, fieldset:invalid {
-    border-color: #d32f2f;
-  }
-
-  /* Style des champs valides */
-  input:not([type="hidden"]):not([type="submit"]):not([type="button"]):not([type="checkbox"]):not([type="radio"]):user-valid,
-  textarea:user-valid,
-  select:user-valid {
-    border: 2px solid #4caf50;
-  }
-
-  /* Formulaire de démonstration / clôturé */
-  .form-demo-note {
-    margin: 0 0 1.5rem;
-    padding: 0.9rem 1.1rem;
-    border-left: 4px solid var(--lowdit-repogo, #2F6BFF);
-    background: color-mix(in srgb, var(--lowdit-repogo, #2F6BFF) 8%, var(--lowdit-white, #fff));
-    border-radius: 0.35rem;
-    font-size: 0.95rem;
-  }
-  fieldset[disabled] {
-    opacity: 0.72;
-  }
-  .form-submit--disabled p {
-    color: var(--lowdit-color-text-subtle, #687280);
-    font-style: italic;
-  }
-</style>
 
 <div class="wrapper" data-width="wide">
   <section id="presentation" class="single-container stack">

@@ -5,6 +5,7 @@
 /resources/
 /assets/jsconfig.json
 hugo.log
+go.sum
 hugo_stats.json
 .hugo_build.lock
 hugo.exe

@@ -1,13 +1,16 @@
 /*
-/// Buttons
+/// Buttons — feuille de page de fromago (data/lowdit/modules/fromago.yaml),
+/// pages type form, écran seulement. Sélecteurs sous la vue inquiry
+/// (:where, sans spécificité ajoutée), variables --fromago-*.
 */
+@media screen {
 
-form,body {
-  --btn-bg--default: var(--base-primary);
-  --base-light: 0%
+:where(.lowdit--model-inquiry) form,body:where(.lowdit--model-inquiry) {
+  --fromago-btn-bg--default: var(--fromago-base-primary);
+  --fromago-base-light: 0%
 }
 
-input[type="submit"],.btn,::file-selector-button {
+:where(.lowdit--model-inquiry) input[type="submit"],:where(.lowdit--model-inquiry) .btn,:where(.lowdit--model-inquiry) ::file-selector-button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -25,67 +28,68 @@ input[type="submit"],.btn,::file-selector-button {
   transition: all ease 0.15s;
   cursor: pointer;
   border-radius: 5px;
-  background: var(--background-effect, hsl(var(--btn-bg--state,var(--btn-bg,var(--btn-bg--type,var(--btn-bg--default)))), var(--base-sat), var(--base-light)));
-  /* box-shadow: var(--enable-shadows,0 1px 1px rgba(0,0,0,0.08),0 2px 2px rgba(0,0,0,0.12),0 4px 4px rgba(0,0,0,0.16),0 8px 8px rgba(0,0,0,0.20)); */  .button,
+  background: var(--fromago-background-effect, hsl(var(--fromago-btn-bg--state,var(--fromago-btn-bg,var(--fromago-btn-bg--type,var(--fromago-btn-bg--default)))), var(--fromago-base-sat), var(--fromago-base-light)));
+  /* box-shadow: var(--fromago-enable-shadows,0 1px 1px rgba(0,0,0,0.08),0 2px 2px rgba(0,0,0,0.12),0 4px 4px rgba(0,0,0,0.16),0 8px 8px rgba(0,0,0,0.20)); */  .button,
   inline-size: fit-content;
   touch-action: manipulation;
   user-select: none;
 }
 
-input[type="submit"]:not(:disabled):hover,
-.btn:not(:disabled):hover {
-  --base-light: 30%;
+:where(.lowdit--model-inquiry) input[type="submit"]:not(:disabled):hover,
+:where(.lowdit--model-inquiry) .btn:not(:disabled):hover {
+  --fromago-base-light: 30%;
   text-decoration: none;
-  /* box-shadow: var(--enable-shadows,0 8px 8px rgba(0,0,0,0.04),0 10px 10px rgba(0,0,0,0.08)); */
+  /* box-shadow: var(--fromago-enable-shadows,0 8px 8px rgba(0,0,0,0.04),0 10px 10px rgba(0,0,0,0.08)); */
   text-decoration: none;
   transform: translateY(0);
 }
 
-input[type="submit"]:not(:disabled):active,
-.btn:not(:disabled):active {
-  --base-light: 20%;
+:where(.lowdit--model-inquiry) input[type="submit"]:not(:disabled):active,
+:where(.lowdit--model-inquiry) .btn:not(:disabled):active {
+  --fromago-base-light: 20%;
   transform: translate(0);
-  /* box-shadow: var(--enable-shadows, inset 1px 1px 1px rgba(0, 0, 0, 0.11), inset 1px 1px 2px rgba(0, 0, 0, 0.11), inset 1px 1px 4px rgba(0, 0, 0, 0.31)); */
+  /* box-shadow: var(--fromago-enable-shadows, inset 1px 1px 1px rgba(0, 0, 0, 0.11), inset 1px 1px 2px rgba(0, 0, 0, 0.11), inset 1px 1px 4px rgba(0, 0, 0, 0.31)); */
 }
 
-input[type="submit"]:disabled,
-.btn:disabled {
-  --background-effect: var(--color-grey);
-  --enable-shadows: none;
-  --btn-bg--state: 0;
+:where(.lowdit--model-inquiry) input[type="submit"]:disabled,
+:where(.lowdit--model-inquiry) .btn:disabled {
+  --fromago-background-effect: var(--color-grey);
+  --fromago-enable-shadows: none;
+  --fromago-btn-bg--state: 0;
   cursor: not-allowed;
   color: var(--color-grey-verylight);
   box-shadow: none;
   text-shadow: 1px 1px 2px var(--color-grey);
 }
 
-.skip {
-  --base-opacity: 0;
-  --enable-shadows: none;
-  --btn-bg--state: transparent;
+:where(.lowdit--model-inquiry) .skip {
+  --fromago-base-opacity: 0;
+  --fromago-enable-shadows: none;
+  --fromago-btn-bg--state: transparent;
   color: var(--text-color, var(--lowdit-color-text-muted));
 }
 
-.primary {
-  --btn-bg--type: var(--base-primary);
+:where(.lowdit--model-inquiry) .primary {
+  --fromago-btn-bg--type: var(--fromago-base-primary);
 }
 
-.secondary {
-  --btn-bg--type: var(--base-secondary);
+:where(.lowdit--model-inquiry) .secondary {
+  --fromago-btn-bg--type: var(--fromago-base-secondary);
 }
 
-.warning {
-  --btn-bg--type: calc(var(--base-hue) + 30);
+:where(.lowdit--model-inquiry) .warning {
+  --fromago-btn-bg--type: calc(var(--fromago-base-hue) + 30);
 }
 
-.action {
-  --btn-bg--type: calc(var(--base-hue) + 120);
+:where(.lowdit--model-inquiry) .action {
+  --fromago-btn-bg--type: calc(var(--fromago-base-hue) + 120);
 }
 
-.btn-large {
+:where(.lowdit--model-inquiry) .btn-large {
   font-size: var(--bigger);
 }
 
-.btn-small {
+:where(.lowdit--model-inquiry) .btn-small {
   font-size: var(--smaller);
+}
 }
