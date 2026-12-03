@@ -9,6 +9,44 @@ reçoivent les sites qui suivent `main`. Politique :
 
 ### Cassé
 
+- **fromago importe lui-même le kit** (`hugo.toml`, `module.imports`) : un
+  site ne déclare que fromago.
+  Où : `theme = ["github.com/lowdit/fromago", "github.com/lowdit/lowdit-kit"]`.
+  Migrer : `theme = "github.com/lowdit/fromago"` (l'ancienne liste marche
+  encore, redondante).
+- **Feuilles des formulaires déclarées** (`data/lowdit/modules/fromago.yaml`,
+  `feuilles`) : `object/form` (types `form`, `contact`), `object/buttons` et
+  `object/form-etats` (type `form`, ex-`<style>` de `form/main.html`),
+  chargées par le kit ; `@media screen` garde l'ancien `media="screen"`.
+  Partial `utils/css.html` supprimé.
+  Où : un gabarit de site qui appelait `partial "utils/css.html"`.
+  Migrer : déclarer la feuille dans `data/lowdit/modules/<site>.yaml`.
+- **Sélecteurs sous la vue inquiry** : les règles des trois feuilles
+  (`form`, `fieldset`, `input`, `.btn`, `.primary`…) ne valent plus que
+  sous `.lowdit--model-inquiry` (`:where`, spécificité inchangée).
+  Où : un site qui sert un formulaire fromago avec un autre modèle.
+  Migrer : `model = "inquiry"` sur ces pages, ou une feuille du site.
+- **Variables préfixées** : `--btn-*` → `--fromago-btn-*`, `--base-*` →
+  `--fromago-base-*`, `--form-control-color` → `--fromago-form-control`,
+  `--background-effect`, `--enable-shadows` → `--fromago-…`.
+  Où : un site qui posait ces variables. Migrer : renommer.
+- **`_default/single.html` retiré** (gabarit Overgo qui appelait
+  `lowdit/image-background` et `lowdit/image`, absents) : les pages simples
+  prennent le gabarit du kit (régions).
+- **Accent de marque** : `views/inquiry.css` lit le rôle
+  `--lowdit-color-highlight` au lieu de `--lowdit-accent-marque` (même
+  turquoise avec la marque par défaut).
+
+### Retiré
+
+- `elements/content.html` : appels de feuilles absentes du module et du kit
+  (`overgo/config/*`, `base/*`, `object/counter`…, inertes) ; la typographie
+  française reste.
+- Règle `form, .form-completed` de `object/form.css`, précédée d'un texte
+  parasite (`rgba(…)`) qui la rendait invalide : jamais appliquée.
+- `exampleSite/go.sum` suivi, `require` figés de `exampleSite/go.mod` : la
+  CI résout la dernière version.
+
 - **Classe de modèle renommée** : la feuille `assets/css/views/*.css` cible
   `.lowdit--model-<feuille>` (posée par le kit) au lieu de `.lowdit--view-<feuille>`.
   Où : CSS d'un site qui ciblait `.lowdit--view-*`. Migrer : renommer à l'identique.

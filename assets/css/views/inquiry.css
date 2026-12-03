@@ -28,7 +28,7 @@
 /* En-tête de page : bandeau accentué */
 .lowdit--model-inquiry .lowdit-page-header {
   margin-block: var(--lowdit-space-6) var(--lowdit-space-4);
-  border-left: 4px solid var(--lowdit-accent-marque);
+  border-left: 4px solid var(--lowdit-color-highlight);
   padding-left: var(--lowdit-space-4);
 }
 
@@ -53,7 +53,7 @@
 }
 
 .lowdit--model-inquiry .lowdit-card:has(a):hover {
-  border-color: color-mix(in srgb, var(--lowdit-accent-marque) 40%, var(--lowdit-color-line));
+  border-color: color-mix(in srgb, var(--lowdit-color-highlight) 40%, var(--lowdit-color-line));
   box-shadow: 0 0.35rem 1rem color-mix(in srgb, var(--lowdit-color-text) 10%, transparent);
 }
 
@@ -77,7 +77,7 @@
 }
 
 .lowdit--model-inquiry .lowdit-btn--primary:hover {
-  background: var(--lowdit-accent-marque);
+  background: var(--lowdit-color-highlight);
   color: var(--lowdit-color-text);
 }
 
@@ -92,7 +92,7 @@
 }
 
 .lowdit--model-inquiry .lowdit-card a:hover {
-  color: var(--lowdit-accent-marque);
+  color: var(--lowdit-color-highlight);
 }
 
 .lowdit--model-inquiry .lowdit-card .lowdit-desc {

@@ -1,43 +1,36 @@
 /*
-/// Form
+/// Form — feuille de page de fromago (data/lowdit/modules/fromago.yaml),
+/// pages type form et contact, écran seulement. Sélecteurs sous la vue
+/// inquiry (:where, sans spécificité ajoutée), variables --fromago-*.
 */
+@media screen {
 
-:root {
-  --form-control-color: hsl(var(--base-violet), var(--base-sat), var(--base-light));
-  --background-color-section: var(--lowdit-color-surface);
-}rgba(253, 253, 253, 0)
-
-form, .form-completed {
-  overflow: hidden;
-  margin: auto auto 3rem;
-  padding: 0;
-  background-color: var(--background-color-section);
-  border-radius: 15px;
-  max-width: unset;
+:where(.lowdit--model-inquiry) {
+  --fromago-form-control: hsl(var(--fromago-base-violet), var(--fromago-base-sat), var(--fromago-base-light));
 }
 
-form p {
+:where(.lowdit--model-inquiry) form p {
   margin: 0 0 1em;
 }
 
-fieldset {
+:where(.lowdit--model-inquiry) fieldset {
   margin: 0 0 var(--baseline,1.5em);
   padding: 0;
   border: none;
 }
 
-fieldset fieldset {
+:where(.lowdit--model-inquiry) fieldset fieldset {
   margin: 0 0 1.5em;
   padding: .5em;
   border: 1px solid;
 }
 
-fieldset > * {
+:where(.lowdit--model-inquiry) fieldset > * {
   overflow: hidden;
   padding: 0.2em;
 }
 
-legend {
+:where(.lowdit--model-inquiry) legend {
   margin-bottom: calc(var(--baseline,1.5em) / 2);
   padding: 0 0 0.3em 0;
   line-height: 1;
@@ -45,20 +38,20 @@ legend {
   color: var(--color-grey-dark);
 }
 
-fieldset fieldset legend {
+:where(.lowdit--model-inquiry) fieldset fieldset legend {
   margin: 0;
   font-size: 1.3em;
   min-height: calc(var(--baseline,1.5em) * 1.5);
 }
 
-.form__required {
+:where(.lowdit--model-inquiry) .form__required {
   display: block;
   float: right;
   padding: 0.3em;
   font-size: var(--smaller);
 }
 
-form label {
+:where(.lowdit--model-inquiry) form label {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -71,14 +64,14 @@ form label {
 }
 
 
-input[type=text],
-input[type=url],
-input[type=tel],
-input[type=date],
-input[type=email],
-input[type=password],
-input[type=number],
-textarea {
+:where(.lowdit--model-inquiry) input[type=text],
+:where(.lowdit--model-inquiry) input[type=url],
+:where(.lowdit--model-inquiry) input[type=tel],
+:where(.lowdit--model-inquiry) input[type=date],
+:where(.lowdit--model-inquiry) input[type=email],
+:where(.lowdit--model-inquiry) input[type=password],
+:where(.lowdit--model-inquiry) input[type=number],
+:where(.lowdit--model-inquiry) textarea {
   box-sizing: border-box;
   margin-bottom: calc(var(--baseline,1.5em) / 2);
   padding: calc(var(--baseline,1.5em) / 2);
@@ -91,136 +84,136 @@ textarea {
   background-color: var(--lowdit-color-background);
 }
 
-input[type=text]:optional,
-input[type=url]:optional,
-input[type=tel]:optional,
-input[type=date]:optional,
-input[type=email]:optional,
-input[type=password]:optional,
-input[type=number]:optional {
+:where(.lowdit--model-inquiry) input[type=text]:optional,
+:where(.lowdit--model-inquiry) input[type=url]:optional,
+:where(.lowdit--model-inquiry) input[type=tel]:optional,
+:where(.lowdit--model-inquiry) input[type=date]:optional,
+:where(.lowdit--model-inquiry) input[type=email]:optional,
+:where(.lowdit--model-inquiry) input[type=password]:optional,
+:where(.lowdit--model-inquiry) input[type=number]:optional {
   border-color: var(--color-grey-dark);
 }
 
-input[type=text]:required,
-input[type=url]:required,
-input[type=tel]:required,
-input[type=date]:required,
-input[type=email]:required,
-input[type=password]:required,
-input[type=number]:required {
+:where(.lowdit--model-inquiry) input[type=text]:required,
+:where(.lowdit--model-inquiry) input[type=url]:required,
+:where(.lowdit--model-inquiry) input[type=tel]:required,
+:where(.lowdit--model-inquiry) input[type=date]:required,
+:where(.lowdit--model-inquiry) input[type=email]:required,
+:where(.lowdit--model-inquiry) input[type=password]:required,
+:where(.lowdit--model-inquiry) input[type=number]:required {
   border-color: var(--color-grey-dark);
 }
 
-input[type=text]:focus-visible,
-input[type=url]:focus-visible,
-input[type=tel]:focus-visible,
-input[type=date]:focus-visible,
-input[type=email]:focus-visible,
-input[type=password]:focus-visible,
-input[type=number]:focus-visible,
-textarea:focus-visible {
-  border-color: var(--form-control-color);
-  outline: 2px solid var(--form-control-color);
+:where(.lowdit--model-inquiry) input[type=text]:focus-visible,
+:where(.lowdit--model-inquiry) input[type=url]:focus-visible,
+:where(.lowdit--model-inquiry) input[type=tel]:focus-visible,
+:where(.lowdit--model-inquiry) input[type=date]:focus-visible,
+:where(.lowdit--model-inquiry) input[type=email]:focus-visible,
+:where(.lowdit--model-inquiry) input[type=password]:focus-visible,
+:where(.lowdit--model-inquiry) input[type=number]:focus-visible,
+:where(.lowdit--model-inquiry) textarea:focus-visible {
+  border-color: var(--fromago-form-control);
+  outline: 2px solid var(--fromago-form-control);
   outline-offset: 2px;
   box-shadow: none;
 }
 
-input[type=text]:focus:not(:focus-visible),
-input[type=url]:focus:not(:focus-visible),
-input[type=tel]:focus:not(:focus-visible),
-input[type=date]:focus:not(:focus-visible),
-input[type=email]:focus:not(:focus-visible),
-input[type=password]:focus:not(:focus-visible),
-input[type=number]:focus:not(:focus-visible),
-textarea:focus:not(:focus-visible) {
+:where(.lowdit--model-inquiry) input[type=text]:focus:not(:focus-visible),
+:where(.lowdit--model-inquiry) input[type=url]:focus:not(:focus-visible),
+:where(.lowdit--model-inquiry) input[type=tel]:focus:not(:focus-visible),
+:where(.lowdit--model-inquiry) input[type=date]:focus:not(:focus-visible),
+:where(.lowdit--model-inquiry) input[type=email]:focus:not(:focus-visible),
+:where(.lowdit--model-inquiry) input[type=password]:focus:not(:focus-visible),
+:where(.lowdit--model-inquiry) input[type=number]:focus:not(:focus-visible),
+:where(.lowdit--model-inquiry) textarea:focus:not(:focus-visible) {
   outline: none;
 }
 
-input[type=text]:disabled,
-input[type=url]:disabled,
-input[type=tel]:disabled,
-input[type=date]:disabled,
-input[type=email]:disabled,
-input[type=password]:disabled,
-input[type=number]:disabled {
+:where(.lowdit--model-inquiry) input[type=text]:disabled,
+:where(.lowdit--model-inquiry) input[type=url]:disabled,
+:where(.lowdit--model-inquiry) input[type=tel]:disabled,
+:where(.lowdit--model-inquiry) input[type=date]:disabled,
+:where(.lowdit--model-inquiry) input[type=email]:disabled,
+:where(.lowdit--model-inquiry) input[type=password]:disabled,
+:where(.lowdit--model-inquiry) input[type=number]:disabled {
   cursor: not-allowed;
   background-color: var(--color-grey-light);
 }
 
-input[type=text]:not(:placeholder-shown),
-input[type=url]:not(:placeholder-shown),
-input[type=tel]:not(:placeholder-shown),
-input[type=date]:not(:placeholder-shown),
-input[type=email]:not(:placeholder-shown),
-input[type=password]:not(:placeholder-shown),
-input[type=number]:not(:placeholder-shown) {
+:where(.lowdit--model-inquiry) input[type=text]:not(:placeholder-shown),
+:where(.lowdit--model-inquiry) input[type=url]:not(:placeholder-shown),
+:where(.lowdit--model-inquiry) input[type=tel]:not(:placeholder-shown),
+:where(.lowdit--model-inquiry) input[type=date]:not(:placeholder-shown),
+:where(.lowdit--model-inquiry) input[type=email]:not(:placeholder-shown),
+:where(.lowdit--model-inquiry) input[type=password]:not(:placeholder-shown),
+:where(.lowdit--model-inquiry) input[type=number]:not(:placeholder-shown) {
   border-color: var(--color-grey-light);
   box-shadow: none;
 }
 
-input[type=text]:not(:placeholder-shown):valid,
-input[type=url]:not(:placeholder-shown):valid,
-input[type=tel]:not(:placeholder-shown):valid,
-input[type=date]:not(:placeholder-shown):valid,
-input[type=email]:not(:placeholder-shown):valid,
-input[type=password]:not(:placeholder-shown):valid,
-input[type=number]:not(:placeholder-shown):valid {
-  border-color: hsl(var(--base-green), var(--base-sat), var(--base-light));
+:where(.lowdit--model-inquiry) input[type=text]:not(:placeholder-shown):valid,
+:where(.lowdit--model-inquiry) input[type=url]:not(:placeholder-shown):valid,
+:where(.lowdit--model-inquiry) input[type=tel]:not(:placeholder-shown):valid,
+:where(.lowdit--model-inquiry) input[type=date]:not(:placeholder-shown):valid,
+:where(.lowdit--model-inquiry) input[type=email]:not(:placeholder-shown):valid,
+:where(.lowdit--model-inquiry) input[type=password]:not(:placeholder-shown):valid,
+:where(.lowdit--model-inquiry) input[type=number]:not(:placeholder-shown):valid {
+  border-color: hsl(var(--fromago-base-green), var(--fromago-base-sat), var(--fromago-base-light));
   box-shadow: none;
 }
 
-input[type=text]:not(:placeholder-shown):invalid,
-input[type=url]:not(:placeholder-shown):invalid,
-input[type=tel]:not(:placeholder-shown):invalid,
-input[type=date]:not(:placeholder-shown):invalid,
-input[type=email]:not(:placeholder-shown):invalid,
-input[type=password]:not(:placeholder-shown):invalid,
-input[type=number]:not(:placeholder-shown):invalid {
-  border-color: hsl(var(--base-red), var(--base-sat), var(--base-light));
+:where(.lowdit--model-inquiry) input[type=text]:not(:placeholder-shown):invalid,
+:where(.lowdit--model-inquiry) input[type=url]:not(:placeholder-shown):invalid,
+:where(.lowdit--model-inquiry) input[type=tel]:not(:placeholder-shown):invalid,
+:where(.lowdit--model-inquiry) input[type=date]:not(:placeholder-shown):invalid,
+:where(.lowdit--model-inquiry) input[type=email]:not(:placeholder-shown):invalid,
+:where(.lowdit--model-inquiry) input[type=password]:not(:placeholder-shown):invalid,
+:where(.lowdit--model-inquiry) input[type=number]:not(:placeholder-shown):invalid {
+  border-color: hsl(var(--fromago-base-red), var(--fromago-base-sat), var(--fromago-base-light));
   box-shadow: none;
 }
 
-input[type=button] {
+:where(.lowdit--model-inquiry) input[type=button] {
   margin-top: 0;
   margin-bottom: 4px;
   box-shadow: 0 5px grey,0 0 20px var(--lowdit-color-line);
 }
 
-input[type=button]:active {
+:where(.lowdit--model-inquiry) input[type=button]:active {
   margin-top: 4px;
   margin-bottom: 0;
   box-shadow: 0 1px grey;
 }
 
-.hf-warning {
+:where(.lowdit--model-inquiry) .hf-warning {
   overflow: hidden;
   margin: calc(var(--baseline,1.5em) / -2) 0 calc(var(--baseline,1.5em) / 2);
   font-size: 75%;
-  color: hsl(var(--base-red), var(--base-sat), var(--base-light));
+  color: hsl(var(--fromago-base-red), var(--fromago-base-sat), var(--fromago-base-light));
 }
 
-.form-help {
+:where(.lowdit--model-inquiry) .form-help {
   font-style: italic;
   font-size: 1rem;
 }
 
-.form-submit {
+:where(.lowdit--model-inquiry) .form-submit {
   margin-top: 3rem;
   text-align: right;
 }
 
-.form-submit > * {
+:where(.lowdit--model-inquiry) .form-submit > * {
   display: inline-block;
   vertical-align: baseline;
 }
 
-.form-submit > p {
+:where(.lowdit--model-inquiry) .form-submit > p {
   color: var(--lowdit-color-text);
   max-width: 250px;
   text-align: right;
 }
 
-.form-control {
+:where(.lowdit--model-inquiry) .form-control {
   padding: 0.2em 0 0.4em;
   font-family: font-family: var(--font-base);;
   justify-content: start;
@@ -232,8 +225,8 @@ input[type=button]:active {
   gap: 0.5em;
 }
 
-fieldset.form-radio,
-fieldset.form-radio legend {
+:where(.lowdit--model-inquiry) fieldset.form-radio,
+:where(.lowdit--model-inquiry) fieldset.form-radio legend {
   padding: 0.3em 0;
   min-height: 1.5em;
   font-family: var(--font-base);
@@ -243,36 +236,36 @@ fieldset.form-radio legend {
   border: 0;
 }
 
-fieldset.form-radio p {
+:where(.lowdit--model-inquiry) fieldset.form-radio p {
   margin-bottom: 0;
 }
 
-.form-radio .flex {
+:where(.lowdit--model-inquiry) .form-radio .flex {
   justify-content: left;
 }
 
-.form-radio p {
+:where(.lowdit--model-inquiry) .form-radio p {
   flex: inherit;
   width: fit-content;
   margin-right: 10px;
 }
-.form-completed form, .completed {
+:where(.lowdit--model-inquiry) .form-completed form, :where(.lowdit--model-inquiry) .completed {
   display: none;
 }
 
-.form-completed .completed {
+:where(.lowdit--model-inquiry) .form-completed .completed {
   display: block;
 }
 
-.form-control + .form-control {
+:where(.lowdit--model-inquiry) .form-control + .form-control {
   margin-top: 1em;
 }
 
-.form-control:focus-within {
-  //color: var(--form-control-color);
+:where(.lowdit--model-inquiry) .form-control:focus-within {
+  //color: var(--fromago-form-control);
 }
 
-input[type="radio"] {
+:where(.lowdit--model-inquiry) input[type="radio"] {
   position: relative;
   /* Add if not using autoprefixer */
   -webkit-appearance: none;
@@ -297,7 +290,7 @@ input[type="radio"] {
   place-content: center;
 }
 
-input[type="radio"]::before {
+:where(.lowdit--model-inquiry) input[type="radio"]::before {
   display: block;
   position: absolute;
   content: "";
@@ -309,17 +302,18 @@ input[type="radio"]::before {
   width: clamp(8px, 26px - 16px, 15px);
   border-radius: 100%;
   transition: 120ms transform ease-in-out;
-  box-shadow: inset 1em 1em var(--form-control-color);
+  box-shadow: inset 1em 1em var(--fromago-form-control);
   /* Windows High Contrast Mode */
   background-color: CanvasText;
   scale: 0;
 }
 
-input[type="radio"]:checked::before {
+:where(.lowdit--model-inquiry) input[type="radio"]:checked::before {
   scale: 1;
 }
 
-input[type="radio"]:focus {
+:where(.lowdit--model-inquiry) input[type="radio"]:focus {
   outline: 1px solid currentColor;
   outline-offset: 1px;
+}
 }

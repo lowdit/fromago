@@ -8,7 +8,6 @@
 | --- | --- | --- |
 | `_partials/form/main.html` | `.wrapper[data-width=wide]`, `.stack`, `.doc-body` | `single-container`, champs legacy |
 | `contact/single.html` | `.wrapper[data-width=reading]` | formulaire contact démo |
-| `_default/single.html` | `.wrapper` + `.doc-body` (héritage Overgo) | `section-header`, `grid` legacy |
 
 ## Hors scope
 

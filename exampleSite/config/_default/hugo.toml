@@ -6,8 +6,8 @@ enableInlineShortcodes = true
 removePathAccents = true
 
 # Modules résolus sur les dépôts locaux par bin/hugo.work (aussi pour hugo server).
-# La prod (config/production) garde les versions épinglées par go.mod.
-theme = ["github.com/lowdit/fromago", "github.com/lowdit/lowdit-kit"]
+# Un seul thème (C1) : fromago importe lui-même le kit.
+theme = "github.com/lowdit/fromago"
 
 [pagination]
   pagerSize = 10
