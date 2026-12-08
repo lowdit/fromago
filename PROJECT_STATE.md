@@ -11,7 +11,7 @@ Rôle : couche 5 : module de formulaires et enquêtes.
 
 ## Contrôles exécutés (2026-12-07, `./test-all.sh`)
 
-- **Rouge** : budget CSS du build production : 71 Ko (`/en/digitala11y/index.html`) pour un plafond de 65 ; 4 feuilles.
+- Budget CSS du build production : 71 Ko le 2026-12-07 (plafond 65, rouge) ; **65 Ko le 2026-12-08** après R2 (kit non commité), plafond 71 Ko maintenu (D21 : fromago hors cible de R2), vert.
 - Banc de cascade : 22 écarts sur 16 pages. Frontières : 18 (F2 18).
 - Vert : build `exampleSite` en développement.
 
@@ -21,8 +21,7 @@ Rôle : couche 5 : module de formulaires et enquêtes.
 
 ## Écarts connus
 
-- **2026-12-08, voulu par l'humain** : `lowdit-kit/scripts/css-budget.json` (non commité) relève le plafond fromago de 65 à 71 Ko, exception temporaire datée. Inscrit dans D21 : exception maintenue, fromago sort des cibles de R2 (fonctionne seul, hors site). `./test-all.sh --sans-banc` du 2026-12-08 est vert sur ce pas à cause de ce relèvement, pas parce que le CSS a diminué (toujours 71 Ko).
-- Budget : 64 Ko projetés si `product-doc` et `zones` sortent ; `.doc-body` (~1,5 Ko) revient dans le commun (D21) : ~65,5 Ko, à mesurer.
+- Aucun écart propre : `.doc-body` est dans la feuille `doc-body` du kit ; la page installation (`layout: product`) reçoit `product-doc` par le kit.
 
 ## Prochaine étape (cap)
 
