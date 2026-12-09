@@ -36,7 +36,7 @@
   border-left: 4px solid var(--lowdit-color-action);
   background: color-mix(in srgb, var(--lowdit-color-action) 8%, var(--lowdit-color-surface));
   border-radius: 0.35rem;
-  font-size: 0.95rem;
+  font-size: var(--lowdit-type-sm-3);
 }
 :where(.lowdit--model-inquiry) fieldset[disabled] {
   opacity: 0.72;
