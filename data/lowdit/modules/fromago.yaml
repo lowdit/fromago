@@ -7,6 +7,7 @@ nom: fromago
 regions: [ouverture, corps, liste]
 modeles:
   inquiry:
+    libelle: Enquête
     feuille: views/inquiry
 # Feuilles de page (lowdit-kit docs/CSS.md, « Feuilles de page ») : écran
 # des formulaires (type form) et du formulaire de contact (type contact).
