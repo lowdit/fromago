@@ -1,49 +1,49 @@
 /* Vue inquiry — Fromago : confiance, formulaires, mesure étroite */
-.lowdit--model-inquiry {
+.model-inquiry {
   --lowdit-main-max: 56rem;
   background: var(--lowdit-color-background);
 }
 
-.lowdit--model-inquiry .lowdit-page-bg {
+.model-inquiry .lowdit-page-bg {
   background: var(--lowdit-color-background);
 }
 
-.lowdit--model-inquiry .lowdit-page-bg::before {
+.model-inquiry .lowdit-page-bg::before {
   opacity: 0.08;
 }
 
-.lowdit--model-inquiry .lowdit-page-bg::after {
+.model-inquiry .lowdit-page-bg::after {
   display: none;
 }
 
-.lowdit--model-inquiry .lowdit-header {
+.model-inquiry .lowdit-header {
   border-bottom: 1px solid var(--lowdit-color-line);
   background: var(--lowdit-color-surface);
 }
 
-.lowdit--model-inquiry .lowdit-main {
+.model-inquiry .lowdit-main {
   max-width: var(--lowdit-main-max);
 }
 
 /* En-tête de page : bandeau accentué */
-.lowdit--model-inquiry .lowdit-page-header {
+.model-inquiry .lowdit-page-header {
   margin-block: var(--lowdit-space-6) var(--lowdit-space-4);
   border-left: 4px solid var(--lowdit-color-highlight);
   padding-left: var(--lowdit-space-4);
 }
 
-.lowdit--model-inquiry .lowdit-page-header h1 {
+.model-inquiry .lowdit-page-header h1 {
   font-size: clamp(1.75rem, 3vw, 2.4rem);
   line-height: 1.1;
   letter-spacing: -0.02em;
 }
 
-.lowdit--model-inquiry .lowdit-page-header .lowdit-desc {
+.model-inquiry .lowdit-page-header .lowdit-desc {
   color: var(--lowdit-color-text-subtle);
 }
 
 /* Cartes de sections (accueil) */
-.lowdit--model-inquiry .lowdit-card {
+.model-inquiry .lowdit-card {
   border-radius: var(--lowdit-radius-md, 0.5rem);
   border: 1px solid var(--lowdit-color-line);
   background: var(--lowdit-color-surface);
@@ -52,18 +52,18 @@
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
 
-.lowdit--model-inquiry .lowdit-card:has(a):hover {
+.model-inquiry .lowdit-card:has(a):hover {
   border-color: color-mix(in srgb, var(--lowdit-color-highlight) 40%, var(--lowdit-color-line));
   box-shadow: 0 0.35rem 1rem color-mix(in srgb, var(--lowdit-color-text) 10%, transparent);
 }
 
 /* Pages de contenu / formulaire : surface blanche posée sur la page crème */
-.lowdit--model-inquiry .lowdit-main .fg-wrapper {
+.model-inquiry .lowdit-main .fg-wrapper {
   max-width: none;
 }
 
-.lowdit--model-inquiry .single-container,
-.lowdit--model-inquiry .lowdit-main .fg-wrapper > .markdown {
+.model-inquiry .single-container,
+.model-inquiry .lowdit-main .fg-wrapper > .markdown {
   background: var(--lowdit-color-surface);
   border: 1px solid var(--lowdit-color-line);
   border-radius: var(--lowdit-radius-lg, 0.75rem);
@@ -71,18 +71,18 @@
   margin-bottom: var(--lowdit-space-5, 1.5rem);
 }
 
-.lowdit--model-inquiry .lowdit-btn--primary {
+.model-inquiry .lowdit-btn--primary {
   background: var(--lowdit-color-text);
   color: var(--lowdit-color-surface);
 }
 
-.lowdit--model-inquiry .lowdit-btn--primary:hover {
+.model-inquiry .lowdit-btn--primary:hover {
   background: var(--lowdit-color-highlight);
   color: var(--lowdit-color-text);
 }
 
 /* Cartes de sections : titres lisibles, description bornée. */
-.lowdit--model-inquiry .lowdit-card a {
+.model-inquiry .lowdit-card a {
   display: block;
   font-size: 1.06rem;
   font-weight: 700;
@@ -91,11 +91,11 @@
   text-decoration: none;
 }
 
-.lowdit--model-inquiry .lowdit-card a:hover {
+.model-inquiry .lowdit-card a:hover {
   color: var(--lowdit-color-highlight);
 }
 
-.lowdit--model-inquiry .lowdit-card .lowdit-desc {
+.model-inquiry .lowdit-card .lowdit-desc {
   display: -webkit-box;
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
@@ -104,26 +104,26 @@
 }
 
 /* Zone de validation : contenue et alignée, sans débordement. */
-.lowdit--model-inquiry .form-submit {
+.model-inquiry .form-submit {
   margin-top: var(--lowdit-space-5, 1.5rem);
   padding-top: var(--lowdit-space-4, 1rem);
   border-top: 1px solid var(--lowdit-color-line);
   text-align: left;
 }
 
-.lowdit--model-inquiry .form-submit > p {
+.model-inquiry .form-submit > p {
   max-width: none;
   margin: 0 0 var(--lowdit-space-3, 0.75rem);
   text-align: left;
 }
 
-.lowdit--model-inquiry .form-submit .btn {
+.model-inquiry .form-submit .btn {
   display: inline-block;
 }
 
-.lowdit--model-inquiry input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="button"]):focus-visible,
-.lowdit--model-inquiry textarea:focus-visible,
-.lowdit--model-inquiry select:focus-visible {
+.model-inquiry input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="button"]):focus-visible,
+.model-inquiry textarea:focus-visible,
+.model-inquiry select:focus-visible {
   border-color: var(--lowdit-color-focus);
   outline: 2px solid var(--lowdit-color-focus);
   outline-offset: 2px;

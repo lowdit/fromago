@@ -5,12 +5,12 @@
 */
 @media screen {
 
-:where(.lowdit--model-inquiry) form,body:where(.lowdit--model-inquiry) {
+:where(.model-inquiry) form,body:where(.model-inquiry) {
   --fromago-btn-bg--default: var(--fromago-base-primary);
   --fromago-base-light: 0%
 }
 
-:where(.lowdit--model-inquiry) input[type="submit"],:where(.lowdit--model-inquiry) .btn,:where(.lowdit--model-inquiry) ::file-selector-button {
+:where(.model-inquiry) input[type="submit"],:where(.model-inquiry) .btn,:where(.model-inquiry) ::file-selector-button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -35,8 +35,8 @@
   user-select: none;
 }
 
-:where(.lowdit--model-inquiry) input[type="submit"]:not(:disabled):hover,
-:where(.lowdit--model-inquiry) .btn:not(:disabled):hover {
+:where(.model-inquiry) input[type="submit"]:not(:disabled):hover,
+:where(.model-inquiry) .btn:not(:disabled):hover {
   --fromago-base-light: 30%;
   text-decoration: none;
   /* box-shadow: var(--fromago-enable-shadows,0 8px 8px rgba(0,0,0,0.04),0 10px 10px rgba(0,0,0,0.08)); */
@@ -44,15 +44,15 @@
   transform: translateY(0);
 }
 
-:where(.lowdit--model-inquiry) input[type="submit"]:not(:disabled):active,
-:where(.lowdit--model-inquiry) .btn:not(:disabled):active {
+:where(.model-inquiry) input[type="submit"]:not(:disabled):active,
+:where(.model-inquiry) .btn:not(:disabled):active {
   --fromago-base-light: 20%;
   transform: translate(0);
   /* box-shadow: var(--fromago-enable-shadows, inset 1px 1px 1px rgba(0, 0, 0, 0.11), inset 1px 1px 2px rgba(0, 0, 0, 0.11), inset 1px 1px 4px rgba(0, 0, 0, 0.31)); */
 }
 
-:where(.lowdit--model-inquiry) input[type="submit"]:disabled,
-:where(.lowdit--model-inquiry) .btn:disabled {
+:where(.model-inquiry) input[type="submit"]:disabled,
+:where(.model-inquiry) .btn:disabled {
   --fromago-background-effect: var(--color-grey);
   --fromago-enable-shadows: none;
   --fromago-btn-bg--state: 0;
@@ -62,34 +62,34 @@
   text-shadow: 1px 1px 2px var(--color-grey);
 }
 
-:where(.lowdit--model-inquiry) .skip {
+:where(.model-inquiry) .skip {
   --fromago-base-opacity: 0;
   --fromago-enable-shadows: none;
   --fromago-btn-bg--state: transparent;
   color: var(--text-color, var(--lowdit-color-text-muted));
 }
 
-:where(.lowdit--model-inquiry) .primary {
+:where(.model-inquiry) .primary {
   --fromago-btn-bg--type: var(--fromago-base-primary);
 }
 
-:where(.lowdit--model-inquiry) .secondary {
+:where(.model-inquiry) .secondary {
   --fromago-btn-bg--type: var(--fromago-base-secondary);
 }
 
-:where(.lowdit--model-inquiry) .warning {
+:where(.model-inquiry) .warning {
   --fromago-btn-bg--type: calc(var(--fromago-base-hue) + 30);
 }
 
-:where(.lowdit--model-inquiry) .action {
+:where(.model-inquiry) .action {
   --fromago-btn-bg--type: calc(var(--fromago-base-hue) + 120);
 }
 
-:where(.lowdit--model-inquiry) .btn-large {
+:where(.model-inquiry) .btn-large {
   font-size: var(--bigger);
 }
 
-:where(.lowdit--model-inquiry) .btn-small {
+:where(.model-inquiry) .btn-small {
   font-size: var(--smaller);
 }
 }

@@ -2,7 +2,7 @@
    feuille de page (data/lowdit/modules/fromago.yaml), pages type form.
    Sélecteurs sous la vue inquiry (:where, sans spécificité ajoutée). */
 /* Style des messages d'erreur pour validation-enhancer */
-:where(.lowdit--model-inquiry) validation-enhancer[message-prefix="custom"]::after {
+:where(.model-inquiry) validation-enhancer[message-prefix="custom"]::after {
   color: var(--lowdit-color-error);
   font-size: 0.8em;
   display: block;
@@ -10,7 +10,7 @@
 }
 
 /* Style des spans d'erreur */
-:where(.lowdit--model-inquiry) span[id^="msg-"] {
+:where(.model-inquiry) span[id^="msg-"] {
   color: var(--lowdit-color-error);
   font-size: 0.8em;
   display: block;
@@ -18,19 +18,19 @@
 }
 
 /* Style des champs invalides */
-:where(.lowdit--model-inquiry) input:invalid, :where(.lowdit--model-inquiry) textarea:invalid, :where(.lowdit--model-inquiry) fieldset:invalid {
+:where(.model-inquiry) input:invalid, :where(.model-inquiry) textarea:invalid, :where(.model-inquiry) fieldset:invalid {
   border-color: var(--lowdit-color-error);
 }
 
 /* Style des champs valides */
-:where(.lowdit--model-inquiry) input:not([type="hidden"]):not([type="submit"]):not([type="button"]):not([type="checkbox"]):not([type="radio"]):user-valid,
-:where(.lowdit--model-inquiry) textarea:user-valid,
-:where(.lowdit--model-inquiry) select:user-valid {
+:where(.model-inquiry) input:not([type="hidden"]):not([type="submit"]):not([type="button"]):not([type="checkbox"]):not([type="radio"]):user-valid,
+:where(.model-inquiry) textarea:user-valid,
+:where(.model-inquiry) select:user-valid {
   border: 2px solid var(--lowdit-color-success-line);
 }
 
 /* Formulaire de démonstration / clôturé */
-:where(.lowdit--model-inquiry) .form-demo-note {
+:where(.model-inquiry) .form-demo-note {
   margin: 0 0 1.5rem;
   padding: 0.9rem 1.1rem;
   border-left: 4px solid var(--lowdit-color-action);
@@ -38,10 +38,10 @@
   border-radius: 0.35rem;
   font-size: var(--lowdit-type-sm-3);
 }
-:where(.lowdit--model-inquiry) fieldset[disabled] {
+:where(.model-inquiry) fieldset[disabled] {
   opacity: 0.72;
 }
-:where(.lowdit--model-inquiry) .form-submit--disabled p {
+:where(.model-inquiry) .form-submit--disabled p {
   color: var(--lowdit-color-text-subtle);
   font-style: italic;
 }
